@@ -10,7 +10,8 @@ simplex is enumerated on a 0.2% grid. Both assignments of any reported CH2
 pair are tested and the cheaper adopted.
 
 Experimental file: "label nucleus delta" per line, '#' comments, 'H3+H4' for an
-unresolved multiplet. Needs classify_ensemble.py alongside it; numpy only.
+unresolved multiplet. Needs classify_ensemble.py alongside it; numpy only. Example
+experimental file included.
 
     fit_shift_populations.py expt.txt --rundir run_wb --nmrdir run_nmr \\
         --pops populations_trim.csv
