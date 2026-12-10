@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """
-analyze_conformers.py -- turn a finished DFT batch into rotamer populations.
+analyze_conformers.py --
 
-Three things that are easy to get wrong, all handled here:
   1. Re-classifies the OPTIMISED geometries -- a structure can change omega or
      flip its N-H during optimisation, so the starting label may be wrong.
   2. De-duplicates -- different starting points routinely converge to the same

@@ -5,7 +5,7 @@ extract_chairs.py -- extract the chair conformers from a GOAT/CREST ensemble.
 Every structure of the requested pucker is kept. No energy cut, so the
 screening method's ranking influences nothing downstream. Rotamer convention
 gg = g-/g+, gt = g+/t, tg = t/g-, from omega_1 = X5-C5-C6-O6; printed at run
-time, since the other literature convention swaps gt and tg.
+time.
 
 Writes <rotamer>_<nh>_conf_NNN.xyz (NNN = index in the input ensemble),
 joblist.txt, and selection.csv covering every input structure. Needs

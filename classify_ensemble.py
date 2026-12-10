@@ -10,8 +10,7 @@ automatically; N or O both work.
     omega_1 = X5-C5-C6-O6  -> first letter    g+ = +60+/-60, g- = -60+/-60,
     omega_2 = C4-C5-C6-O6  -> second letter   t = 180+/-60
 
-The literature has two conventions and they swap gt and tg, so both torsions
-are returned. Cremer-Pople theta near 0 is 4C1 and near 180 is 1C4, which
+Cremer-Pople theta near 0 is 4C1 and near 180 is 1C4, which
 depends on traversing the ring X5 -> C1 -> ... -> C5 -- verify against one
 structure you know. Bonds from covalent radii; numpy only.
 """

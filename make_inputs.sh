@@ -8,8 +8,6 @@
 #               Defaults to the production level; override only for a
 #               deliberate sensitivity test.
 #
-# WB97X-D4 has dispersion built in -- never add a separate D4/D3BJ keyword.
-# B3LYP does need an explicit D4.
 
 set -u
 

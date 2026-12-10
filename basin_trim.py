@@ -3,12 +3,6 @@
 basin_trim.py -- choose which conformers of each rotamer basin get shielding
 calculations, and verify they have them.
 
-Selection is by COVERAGE of each basin's own Boltzmann weight (--cover 0.95),
-not by a fixed count. A fixed count oversamples a peaked basin and undersamples
-a flat one; the fraction of basin weight sampled is what sets how reliable that
-basin's limiting values are. Counts need not match between basins, coverage
-should. Non-4C1 conformers are discarded first.
-
 Run from the directory holding the compound folders. Per folder it writes
 basin_names.txt, missing_nmr.txt and populations_trim.csv -- the last is what
 you pass to fit_shift_populations.py as --pops. Basin weights renormalise from

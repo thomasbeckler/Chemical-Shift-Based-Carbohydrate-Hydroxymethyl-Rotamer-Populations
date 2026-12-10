@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 fit_shift_populations.py -- rotamer populations from experimental NMR shifts,
-after Plazinski & Widmalm, J. Chem. Inf. Model. 2026, 66, 8361.
+derived from Plazinski & Widmalm, J. Chem. Inf. Model. 2026, 66, 8361.
 
 Basin-average shieldings (DFT Boltzmann weights, renormalised within each
 basin) are combined at trial populations, converted by delta = sigma_ref -

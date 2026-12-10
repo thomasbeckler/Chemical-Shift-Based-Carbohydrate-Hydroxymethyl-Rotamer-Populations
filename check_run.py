@@ -6,13 +6,6 @@ Run from the directory holding the compound folders. For each job it checks
 four things, any of which silently removes a structure from the ensemble or,
 worse, leaves a bad one in:
 
-  terminated   ORCA finished rather than crashing or being killed
-  converged    the geometry optimisation actually converged
-  minimum      no imaginary vibrational modes -- a saddle point is not a
-               conformer, and its thermal correction is meaningless
-  xyz          the optimised geometry file exists, since that is what the
-               downstream scripts read
-
     check_run.py
     check_run.py --rundir run_nmr2 --joblist nmr_inp/joblist.txt --freq-check no
 """
