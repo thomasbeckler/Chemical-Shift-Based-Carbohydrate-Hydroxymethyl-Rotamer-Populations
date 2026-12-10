@@ -1,0 +1,18 @@
+# experimental shifts, compound 1 (DNJ-like iminosugar), D2O
+# label   nucleus   delta_ppm
+C1        13C       48.7
+C2        13C       70.9
+C3        13C       78.4
+C4        13C       71.6
+C5        13C       60.5
+C6        13C       61.4
+H2         1H        3.51
+H3         1H        3.34
+H4         1H        3.25
+H5         1H        2.57
+H6a        1H        3.85
+H6b        1H        3.65
+# H1a 3.14 and H1b 2.48 are omitted: not stereospecifically assigned and
+# far from omega. Add them back with the same a/b caveat if you want them.
+H1a        1H        3.14
+H1b        1H        2.48
