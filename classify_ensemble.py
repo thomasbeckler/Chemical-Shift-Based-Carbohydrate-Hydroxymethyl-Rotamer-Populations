@@ -140,7 +140,7 @@ def canonical_ring(adj, ring, x5, c5):
 
     Cremer-Pople theta depends on traversal direction, so 4C1 vs 1C4 is only
     meaningful with a fixed convention. Starting at the ring heteroatom and
-    walking AWAY from C5 reproduces the standard carbohydrate numbering.
+    walking away from C5 reproduces the standard carbohydrate numbering.
     """
     ring_set = set(ring)
     first = [i for i in adj[x5] if i in ring_set and i != c5]
